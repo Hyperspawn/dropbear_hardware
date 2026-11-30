@@ -1,0 +1,84 @@
+{
+ "schema": "dropbear-data-v1",
+ "hf_repo": "Hyperspawn/dropbear-cad",
+ "hf_repo_type": "dataset",
+ "default_groups": [
+  "v2"
+ ],
+ "groups": {
+  "v2": "Dropbear v2, the whole robot as one GLB: 649 parts named body/part, coloured by material (motors by type), millimetres, from dropbear_cad tools/export_assembly.py",
+  "v1": "v1 exports: the assembly as USD, each subassembly as FBX (and the left leg as STL)"
+ },
+ "files": [
+  {
+   "group": "v2",
+   "hf": "v2/Dropbear_v2.glb",
+   "dst": "Assembly/v2/Dropbear_v2.glb",
+   "bytes": 133978944,
+   "sha256": "1c6ee2250ad2c57570c82032e4794ff4732237f705290b8c2faebe9a99f1c89e"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Assembly/Dropbear.usd",
+   "dst": "Assembly/Dropbear.usd",
+   "bytes": 34542179,
+   "sha256": "48d6b895a0dc659931778af77494ef0424096c6059ccbc2193e72c7f71db2ea3"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Arms/Left-Arm.fbx",
+   "dst": "Subassemblies/Arms/Left-Arm.fbx",
+   "bytes": 17181440,
+   "sha256": "6fc2fd1ed04c62437fee038e71c03dd6078c8c10e7829a8468814a51f8f46fa8"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Arms/Right-Arm.fbx",
+   "dst": "Subassemblies/Arms/Right-Arm.fbx",
+   "bytes": 17177376,
+   "sha256": "2aa84123ec734d9c60fffd384d007cc14e9500ce53c7491369b39cb2410d64ec"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Head/Head.fbx",
+   "dst": "Subassemblies/Head/Head.fbx",
+   "bytes": 26621376,
+   "sha256": "2ee7edca8cbc7ec9075012470241e9111a0bb3bb6f46ff7ca55d4b466cd2fad8"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Legs/Left-Leg.fbx",
+   "dst": "Subassemblies/Legs/Left-Leg.fbx",
+   "bytes": 15849264,
+   "sha256": "56953ccb79265b1128e5d7cafe0ad584a9757b457fa7a0010ca44ec099f58de9"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Legs/Right-Leg.fbx",
+   "dst": "Subassemblies/Legs/Right-Leg.fbx",
+   "bytes": 15814944,
+   "sha256": "ec835ab86adfe73268ee350cf9f6a6757d81d14d14ba8fa0969a64bbaf6f7e41"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Legs/Left-Leg.stl",
+   "dst": "Subassemblies/Legs/Left-Leg.stl",
+   "bytes": 30502784,
+   "sha256": "f81c21553381887550144b7e11509fb8fdd0d38e6ece22dd17bde9b459aa5c50"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Pelvis/Pelvis.fbx",
+   "dst": "Subassemblies/Pelvis/Pelvis.fbx",
+   "bytes": 11279264,
+   "sha256": "9840d52e000b8c4f3edb00673ed4ae2d38833f006f9b2df434a1f71f9830516b"
+  },
+  {
+   "group": "v1",
+   "hf": "v1/Subassemblies/Torso/torso.fbx",
+   "dst": "Subassemblies/Torso/torso.fbx",
+   "bytes": 11527660,
+   "sha256": "cd96ce9b123117e5ebeb0640d00eb2cc2a61382f32e87730d8a1be637b0867c3"
+  }
+ ]
+}

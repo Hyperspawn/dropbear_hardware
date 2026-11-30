@@ -1,0 +1,9 @@
+# on Hugging Face (tools/fetch_data.py, data_manifest.json)
+Assembly/v2/
+Assembly/Dropbear.usd
+Subassemblies/**/*.fbx
+Subassemblies/Legs/Left-Leg.stl
+*.part
+CLAUDE.local.md
+.bridge/
+.env
