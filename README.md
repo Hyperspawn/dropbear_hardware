@@ -18,7 +18,7 @@ first; v1, the 2025 Fusion design it was built from, follows below.
 <img src="Images/v2/motors_back.jpg" width="40%" alt="Dropbear v2 from the back"></p>
 
 v2 puts MyActuator's own 3D models of the new motors (10 X8-120, 4 X10-200, 4 X6-60) on the joint axes. Every bracket
-they touch is re-made, 3 printed parts become machined 7075 aluminium, and ankle motor B moves 10 mm out. Why each
+they touch is re-made, 8 printed parts become machined 7075 aluminium (the 4 ankle cranks and 4 hip hubs), and ankle motor B moves 10 mm out. Why each
 motor: [Dropbear versions/v2](https://github.com/Hyperspawn/Dropbear/blob/main/versions/v2/README.md).
 
 | File | What | Get it |
@@ -101,12 +101,6 @@ Dropbear is designed as a general-purpose humanoid platform — open, modular, a
 ## 📬 Contributing
 
 Got a better frame layout, hand mechanism, or weight optimization? Fork and PR! Open source robotics gets better with shared iterations.
-
----
-
-## 📄 License
-
-[MIT](LICENSE)
 
 ---
 
